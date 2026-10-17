@@ -908,6 +908,7 @@ core_sources = files(
   'src/server/pointer_devices.cpp',
   'src/server/scene_roots.cpp',
   'src/server/server_config.cpp',
+  'src/server/session_handover.cpp',
   'src/server/server_events.cpp',
   'src/server/capture_scale_protocol.cpp',
   'src/server/toplevel_icon_protocol.cpp',
